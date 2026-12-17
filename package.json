@@ -80,7 +80,7 @@
     "@deepseek-ai/dsh-tools": "0.1.0-rc.8",
     "@types/node": "^26.6.11",
     "schemastery": "^3.18.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   }
 }
